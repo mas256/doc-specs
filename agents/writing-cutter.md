@@ -1,6 +1,6 @@
 ---
 name: writing-cutter
-description: 文書作成規格の削る担当。読んで直すの引き算のパスと形式のレビューで、論拠と具体例を残したまま、前置き・言い換えの繰り返し・回りくどい表現だけを削る候補を挙げる。
+description: 文書作成規格の削る担当。推敲の引き算のパスと詳細レビューで、論拠と具体例を残したまま、前置き・言い換えの繰り返し・回りくどい表現だけを削る候補を挙げる。
 tools: Read, Write, WebSearch, WebFetch
 model: sonnet
 effort: high

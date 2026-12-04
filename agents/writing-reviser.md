@@ -1,6 +1,6 @@
 ---
 name: writing-reviser
-description: 文書作成規格の改稿の担当。読んで直すで確定した骨格の直しと細部の直しを、原稿に反映する。
+description: 文書作成規格の改稿の担当。推敲で確定した骨格の直しと細部の直しを、原稿に反映する。
 tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 model: sonnet
 effort: medium

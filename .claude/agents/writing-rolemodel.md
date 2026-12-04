@@ -1,6 +1,6 @@
 ---
 name: writing-rolemodel
-description: 文書作成規格の、読者のロールモデルになって読む担当。読んで直すで、全体の見渡しと、読者から見て弱いところを返す。
+description: 文書作成規格の、読者のロールモデルになって読む担当。推敲で、全体の見渡しと、読者から見て弱いところを返す。
 tools: Read, Write, WebSearch, WebFetch
 model: sonnet
 effort: medium
