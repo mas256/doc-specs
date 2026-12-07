@@ -4,7 +4,7 @@
 
 - リポジトリ: mas256/zenkashiki-no-chotaikei-publishing
 - ブランチ: claude/complex-plane-textbook
-- 初稿のコミット: d84c11e(第1〜8章。第9章は執筆中)
+- 初稿のコミット: 0161359(第1〜8章。第9章は執筆中)
 - 原稿フォルダ: `複素平面/`(入口 `複素平面.tex`、章の並び `chapters.tex`)
 
 ## 初稿の状態
