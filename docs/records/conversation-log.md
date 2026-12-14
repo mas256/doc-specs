@@ -1501,3 +1501,23 @@ trialsにtrial1からtrial3までのディレクトリを作成してくださ�
 ## 窓口(2026-12-14 13:02 UTC)
 
 You've hit your 5-hour limit · resets 1:50pm (UTC)
+
+工程: 新しい指示書の試行 / 状態: 確認待ち / 今回の質問: 0件
+
+#### 結論
+作業が止まったところから続け、trials/ の下に trial1〜trial3 のディレクトリを作って、main に push しました(0fd8ea0)。
+
+| ディレクトリ | 試行 | リンク |
+| --- | --- | --- |
+| trials/trial1 | かくれんぼう・指示書なし・任せきり | https://github.com/mas256/doc-specs/tree/main/trials/trial1 |
+| trials/trial2 | かくれんぼう・新しい指示書・任せきり | https://github.com/mas256/doc-specs/tree/main/trials/trial2 |
+| trials/trial3 | 最大・最小問題のアプローチ・新しい指示書・議論に加わる | https://github.com/mas256/doc-specs/tree/main/trials/trial3 |
+
+git は空のディレクトリを記録できないので、それぞれに README.md を一つ置きました。中身は、渡す文、条件、そこに置くものです。試行の会話には、それぞれのディレクトリに作業フォルダ一式(final.md と records/)を作るように指示してください。
+
+#### 次に
+三つの試行が終わったら知らせてください。中身を読み、12月7日の結果と比べて分析します。
+
+## 依頼者(2026-12-14 14:23 UTC)
+
+trialsの3フォルダは2026-12-14の中に入れてください
