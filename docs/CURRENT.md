@@ -291,3 +291,4 @@
 - 依頼者(2026-12-14):「trialsの3フォルダは2026-12-14の中に入れてください」→ trials/2026-12-14/trial1〜trial3 に移した。
 - 依頼者(2026-12-14):「READMEの内容をプロンプトのみにしてください」→ trials/2026-12-14/trial1〜3 の README.md を、渡す文だけにした(条件と関わり方は trial-prompts.md と CURRENT.md に残っている)。
 - 依頼者(2026-12-14):「現在作業を開始しました」(trials/2026-12-14 の試行を始めた)。
+- 依頼者(2026-12-15):「trial 1,2とturing-complete-on-spreadsheetでの作業が完了しました」→ 窓口が trial1(origin/claude/nice-dijkstra-ad67es)、trial2(origin/claude/sharp-bardeen-7bw9a1)の final.md・records と、turing-complete-on-spreadsheet の記事(articles/2026-11-27-qiita-spreadsheet-computer、12-10〜12-15)の records/current.md を読んで報告した。見つけたこと:trial1 は指示書なしのはずが指示書に沿って動いていた(条件が崩れている)。両方の conversation.md は逐語ではなく要約。記事は旧版の指示書で作られ、完成後に「流れが悪い」ため骨格から作り直した。
