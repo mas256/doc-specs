@@ -1,6 +1,6 @@
 # 推敲の所見(初稿 v1 に対して)
 
-- 状態: 議論中(依頼者の決定待ち)
+- 状態: 決定済(2026-12-16)。Q31 a(造語を避ける指示つき)、Q32 a(S1・S3・S5・S7)、Q33 b。
 - 元の所見: `review-rolemodel-1.md`(第1〜3章)、`review-rolemodel-2.md`(第4〜5章)、`review-rolemodel-3.md`(第6〜8章)、`review-rolemodel-4.md`(第9〜10章・補遺)。事実の検証は `check-1.md`〜`check-4.md`。
 
 ## 1. 骨格の読み直し(本文から抜き出した問いと答えの並び vs 骨格 v3)
