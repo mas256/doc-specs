@@ -14,7 +14,7 @@
 | F4 | Netscape(1995発見)は鍵の乱数の種を時刻・プロセスID・親プロセスIDから作っていた | 確認済(要約) | https://people.eecs.berkeley.edu/~daw/papers/ddj-netscape.html |
 | F5 | Debian の OpenSSL の欠陥(DSA-1571、2008年5月13日、CVE-2008-0166)。独自の変更で鍵が推測可能に | 確認済(要約) | https://lists.debian.org/debian-security-announce/2008/msg00152.html |
 | F6 | F5 の版は種がほぼプロセスIDだけで、系列はアーキテクチャごとに32,767通り | 確認済(要約、Debian wiki)。勧告本文は未確認 | https://wiki.debian.org/SSLkeys |
-| F7 | 「二行消しただけ」という経緯 | 未確認(担当の知識)。使うなら要確認 | ― |
+| F7 | Debian の欠陥は Valgrind の警告を消す変更で入った。消した行数は出典が食い違う(一行/二行) | 経緯は確認済(要約)、行数は未確認。本文で行数を言わない | https://research.swtch.com/openssl |
 | F8 | PS3 は署名のたびに変えるべき値 k を使い回し、秘密鍵が割り出された(2010末) | 確認済(要約、二次資料のみ) | https://games.slashdot.org/story/10/12/29/204253/playstation-3-code-signing-cracked-for-good |
 | F9 | RFC 6979: k を乱数でなく秘密鍵とメッセージから決定的に作る(HMAC) | 確認済(要約) | https://www.rfc-editor.org/rfc/rfc6979.html |
 | F10 | F9 に乱数を混ぜ戻す提案(故障注入などへの対策)がある | 確認済(要約)。草案であり標準ではない | https://datatracker.ietf.org/doc/draft-mattsson-cfrg-det-sigs-with-noise/ |
@@ -35,3 +35,17 @@
 | F25 | 暗号用の擬似乱数が存在するかは未証明(一方向性関数の存在と同値) | 未解決という点は確認済(要約)。同値(HILL 1999)は未確認(担当の知識) | 同上 |
 | F26 | 決まった計算は、入力の不確かさ(エントロピー)を増やせない | 情報理論の基本として担当の知識。出典は未確認 | ― |
 | F27 | 1994年モントリオールのカジノで、毎朝同じ種に戻るキノを当てた客 | 未確認(二次資料が弱い) | https://www.lasvegasadvisor.com/blog/a-keno-system-that-works/ |
+
+## 歴史順(骨格 v2)のために足した事実
+| ID | 事実 | 区分 | 出典 |
+| --- | --- | --- | --- |
+| F28 | RAND は1947年4月29日から「電子ルーレット」で数字を作り始め、偏りを直し、1955年に本にした | 確認済(要約) | https://www.rand.org/pubs/monograph_reports/MR1418.html |
+| F29 | 英国の抽選機 ERNIE の初抽選は1957年6月。ネオン管の雑音を使った | 確認済(要約) | https://www.nsandi.com/about-us/ernie |
+| F30 | 中央二乗法は1940年代後半(1946年、1947年ごろ、1949年発表と出典に幅) | 年は未確定。本文は「1940年代後半」にとどめる | https://en.wikipedia.org/wiki/Middle-square_method |
+| F31 | メルセンヌ・ツイスタは松本と西村が1998年に論文発表。周期 2^19937−1 | 確認済(要約、二次資料) | https://en.wikipedia.org/wiki/Makoto_Matsumoto_(mathematician) |
+| F32 | 時期: Netscape の欠陥は1995年9月、Debian の欠陥版は2006年9月に配布・2008年5月に公表 | 確認済(要約) | https://people.eecs.berkeley.edu/~daw/my-posts/netscape-cracked / https://lists.debian.org/debian-security-announce/2008/msg00152.html |
+| F33 | Lehmer の「掛けて割る」方法(1948、1949、1951と出典に幅) | 年は未確定 | https://history.computer.org/pioneers/lehmer.html |
+| F34 | x→(5x+3) を16で割った余り、0始まり: 0,3,2,13,4,7,6,1,8,11,10,5,12,15,14,9,0。16個が一度ずつ出て、偶奇が交互 | 確認済(担当が計算) | 手計算 |
+| F35 | ERNIE 5 は量子(光)を源にする(2019年の報道) | 確認済(要約) | https://www.theregister.com/2019/03/01/ernie_quantum_el_reg/ |
+| F36 | 次の1ビットの物差しは Blum–Micali と Yao(1982) | Yao は確認済(要約、F24)。Blum–Micali の年と会議は未確認(担当の知識) | https://crypto.stanford.edu/pbc/crypto/prng.html |
+| F37 | RFC 6979 は2013年、CURBy の論文は2025年6月 | CURBy は確認済(要約、F22)。RFC の年は未確認(担当の知識) | https://www.rfc-editor.org/rfc/rfc6979.html |
