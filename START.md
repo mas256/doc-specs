@@ -12,13 +12,13 @@
 | --- | --- | --- | --- |
 | **A** | **新しく文書を作る** | 壁打ちから構成・執筆・推敲まで一気通貫で作る | `common.md`、`orchestrator.md`、`handoff.md`、`writing/phase-1-discussion.md` |
 | **B** | **原稿を推敲・ブラッシュアップする** | 既存原稿の構成と読みやすさを対話しながら整える | `common.md`、`orchestrator.md`、`handoff.md`、`writing/phase-5-reading.md` |
-| **C** | **詳細レビュー（指摘・対応一覧の作成）** | 構造・事実・表記・UIを網羅的に点検し、指摘・対応一覧（採否表）を作る | `common.md`、`handoff.md`、`review/core.md`、`review/role-lead.md` |
+| **C** | **詳細レビュー（指摘・対応一覧の作成）** | 骨格・事実・細部を点検し、誤りと読者が困る箇所を指摘・対応一覧（採否表）にまとめる | `common.md`、`handoff.md`、`review/core.md`、`review/role-lead.md` |
 
 ### レビュー後の継続工程
 | 記号 | 依頼の種類（ユーザー向け名称） | 用途の目安 | 最初に読むファイル |
 | --- | --- | --- | --- |
 | **D** | **レビュー結果をもとに修正する** | Cで確定した指摘・対応一覧（採否表）に沿って原稿を直す | `common.md`、`handoff.md`、`review/revision.md` |
-| **E** | **修正後の最終チェック** | 指摘事項が正しく反映されているか再検証する | `common.md`、`handoff.md`、`review/core.md`、`review/role-verifier.md` |
+| **E** | **修正後の最終チェック** | 指摘が正しく反映されているか確かめ、全文を通読する | `common.md`、`handoff.md`、`review/core.md`、`review/role-verifier.md`、`writing/phase-5-reading.md` |
 
 どれにも当てはまらない場合は、推測で始めず依頼者に確認する。
 
